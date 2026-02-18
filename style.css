@@ -1,0 +1,1111 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    min-height: 100vh;
+}
+
+.banner{
+    width: 100%;
+    height: 729px;
+    padding-inline: 165px;
+    background-image: url(./images/back.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block:35px ;
+    border-bottom: 1px solid grey;
+    
+}
+
+.header-half{
+    display: flex;
+    align-items: center;
+    gap:197px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+nav span {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: white;
+    cursor: pointer;
+    font-family: manrope;
+    transition: all 0.2s ease;
+}
+h2{
+    font-size: 30px;
+    color: white;
+    letter-spacing: 1px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: manrope;
+}
+
+nav span:hover{
+    color: #D87D4A;
+}
+
+.new-product{
+    color: grey;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-top: 125px;
+    letter-spacing: 10px;
+    font-family: Manrope;
+    margin-left: 105px;
+}
+.xx99{
+    color: white;
+    font-size: 56px;
+    font-weight: bold;
+    font-family: Manrope;
+    text-transform: uppercase;
+    line-height: 58px;
+    margin-top: 24px;
+    margin-left: 105px;
+    max-width: 400px;
+}
+.text{
+    font-family: manrope;
+    font-size: 15px;
+    opacity: 75%;
+    color: white;
+    line-height: 25px;
+    margin-top: 24px;
+    margin-left: 105px;
+}
+.see-product{
+    font-size: 13px;
+    color: white;
+    font-family: manrope;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 15px;
+    background-color: #D87D4A;
+    width: 160px;
+    height: 48px;
+    margin-top: 40px;
+    margin-left: 105px;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    display: block;
+}
+.see-product:hover{
+    color: #000000;
+    transform: scale(1.1);
+}
+
+
+.categories{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0 120px;
+    margin-top: 200px;
+}
+.category-card{
+    background-color: #f1f1f1;
+    max-width: 350px;
+    height: 204px;
+    position: relative;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 28px;
+    text-align: center;
+    justify-content: flex-end;
+    flex: 1;
+    overflow: visible;
+    padding-bottom: 30px;
+}
+
+.category-card span{
+    font-size: 18px;
+    font-weight: bold;
+    font-family: manrope;
+    letter-spacing: 1.29px;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: block;
+    text-align: center; 
+    justify-content: center;
+    margin-bottom: 10px;
+    width: 100%;
+}
+.category-card > img{
+    position: absolute;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    filter: drop-shadow(10px 55px 30px rgba(19,18,18,0.25));
+    width: 120px;
+    height: auto;
+    transition: all 0.3s ease-in-out;
+}
+
+.category-card img:hover{
+    transform: translateX(-50%)translateY(-15px);
+}
+
+.category-card p{
+    font-family: manrope;
+    letter-spacing: 1px;
+    font-size: 13px;
+    font-weight: bold;
+    color: black;
+    opacity: 50%;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    gap: 8px;
+    
+}
+.category-card p:hover{
+    color: #D87D4A;
+}
+.category-card p img{
+    width: 8px;
+    opacity: 100%;
+    height: auto;
+    display: inline-block;
+    
+
+}
+
+.orange-container{
+    background-color: #D87D4A;
+    max-width:1110px;
+    justify-content: center;
+    align-items: center;
+    height: 560px;
+    margin: 168px auto 0px;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 8px;
+    padding: 133px 95px 124px ;
+    overflow: hidden;
+}
+.circle-line{
+    width: 500px;
+    height: 500px;
+    opacity: 50%;
+    background-color: transparent;
+    border: solid 1px #d8d8d8;
+    position: absolute;
+    border-radius: 100%;
+}
+.circle-line1{
+    width: 550px;
+    height:550px;
+    opacity: 50%;
+    background-color: transparent;
+    border: solid 1px #d8d8d8;
+    position: absolute;
+    border-radius: 100%;
+    left: 70px;
+    top:110px;
+}
+.circle-line2{
+    width: 900px;
+    height:900px;
+    opacity: 50%;
+    background-color: transparent;
+    border: solid 1px #d8d8d8;
+    border-radius: 100%;
+    position: absolute;
+    left: -70px;
+    top:-40px;
+}
+.speaker-div{
+    background-image: url(./images/speakerdiv.svg);
+    width: 410px;
+    height: 493px;
+    left: 117px;
+    top: 67px;
+    position: absolute;
+    transition:transform 0.5s ease-in-out;
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+.speaker-div:hover{
+    transform: scale(1.1) translateY(-20px);
+}
+.orange-container span{
+    color: rgb(255, 255, 255);
+    line-height: 58px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    max-width: 260px;
+    font-size: 56px;
+    left: 666px;
+    top:133px;
+    position: absolute;
+    font-family: manrope;
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+    
+}
+.orange-container span:hover{
+    color: #000;
+}
+.speaker-text{
+    color: white;
+    opacity: 75%;
+    max-width: 335px;
+    font-family: manrope, sans-serif;
+    margin-left: 570px;
+    margin-top: 150px;
+}
+.speaker-product{
+    font-size: 13px;
+    color: white;
+    font-family: manrope;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 15px;
+    background-color: #030303;
+    width: 160px;
+    height: 48px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin-left: 570px;
+    margin-top: 40px;
+    position: absolute;
+
+}
+.speaker-product:hover{
+    color: #000000;
+    transform: scale(1.1);
+    background-color: grey;
+}
+
+.zx7-container{
+    background-image:url(./images/speaker-zx7);
+    position: relative;
+    max-width: 1110px;
+    justify-content: center;
+    align-items: center;
+    height: 320px;
+    margin: 40px auto 0;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+}
+.zx7-container span{
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color:rgb(0, 0, 0);
+    position: absolute;
+    font-family: manrope;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    top:101px;
+    left:95px;
+}
+.zx7-container span:hover{
+    color:#D87D4A;
+}
+.zx7-product{
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+    font-family: manrope;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 14px;
+    padding-left: 30.5px;
+    background-color:transparent;
+    border: 1px solid rgb(0, 0, 0);
+    width: 159px;
+    height: 48px;
+    top: 171px;
+    left: 96.5px;
+    cursor: pointer;
+    position: absolute;
+    transition: all 0.3s ease-in-out;
+}
+.zx7-product:hover{
+    color: #ffffff;
+    transform: scale(1.1);
+    background-color: rgb(0, 0, 0);
+}
+
+.earphone-section{
+    max-width: 1110px;
+    justify-content: center;
+    align-items: center;
+    height: 320px;
+    margin: 40px auto 0;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    
+}
+.earphone-image{
+    background-image: url(./images/earphone-image.svg);
+    flex: 1;
+    height: 320px;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+    background-size: cover;
+    background-position: center;
+}
+.earphone-image:hover{
+    transform: scale(1.05);
+}
+
+.yx1-earphones{
+    background-color: #f1f1f1;
+    flex:1;
+    height: 320px;
+    border-radius: 8px;
+    
+    flex: 1;
+   
+}
+.yx1-earphones span{
+    font-weight: bold;
+    font-size: 28px;
+    color: #000;
+    font-family: manrope;
+    letter-spacing: 2px;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    margin-top: 100px;
+    margin-left: 95px;
+    display: block;
+}
+.yx1-earphones span:hover{
+    color: #D87D4A;
+}
+.yx1-product{
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+    font-family: manrope;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding-top: 14px;
+    padding-left: 30.5px;
+    background-color:transparent;
+    border: 2px solid rgb(0, 0, 0);
+    margin-top: 30px;
+    margin-left: 95px;
+    width: 159px;
+    height: 48px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.yx1-product:hover{
+    color: #ffffff;
+    transform: scale(1.1);
+    background-color: rgb(0, 0, 0);
+}
+
+.about-gear{
+    background-color: rgb(255, 255, 255);
+    max-width: 1110px;
+    min-height: 588px;
+    height: auto;
+    margin: 200px auto 0;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.about-gear span{
+    line-height: 44px;
+    font-family: manrope;
+    font-weight: bold;
+    font-size: 40px;
+    letter-spacing: 1.43px;
+    position: absolute;
+    top: 147px;
+    text-transform: uppercase;
+    max-width: 445px;
+    
+}
+.about-gear strong{
+    color: #D87D4A;
+    display: inline-block;
+    
+}
+.gear-text{
+    font-family: manrope;
+    font-size: 15px;
+    line-height: 25px;
+    color: #000;
+    opacity: 50%;
+    max-width: 440px;
+    top: 267px;
+    position: absolute;
+}
+
+.man-image{
+    background-image: url(./images/man-image.svg);
+    width: 540px;
+    height: 588px;
+    right:1px;
+    margin-left: 570px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.footer{
+    width: 100%;
+    height: auto;
+    margin-top: 200px;
+    background-color: #101010;
+    position: relative;
+    font-family: manrope;
+    padding: 75px 165px 48px;
+    
+}
+.footer-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.footer img{
+    width: 143px;
+    height: 25px;
+    margin-bottom: 20px;
+    background-repeat: no-repeat;
+}
+
+.footer-description{
+    max-width: 530px;
+    color: #ffffff;
+    opacity: 50%;
+    line-height: 25px;
+    font-size: 15px;
+    margin: 0;
+}
+.footer-nav span{
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+    text-transform: uppercase;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    margin-top: 0;
+    
+}
+
+.footer-nav {
+    display: flex;                  
+    gap: 34px;                     
+    
+    
+}
+.footer-nav span:hover {
+    color: #D87D4A;
+}
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-copyright{
+    font-size: 15px;
+    padding-top: 30px;
+    font-weight: bold;
+    line-height: 25px;
+    margin-top: 0;
+    color:white;
+    opacity: 50%;
+}
+.social-icons {
+    display: flex;
+    gap: 16px;
+    
+}
+.social-icons img {
+    width: 24px;                      
+    height: 24px;
+    cursor: pointer;
+    transition: all 0.6s ease-in-out;
+}
+.social-icons img:hover{
+    rotate: 360deg;
+
+}
+
+
+
+
+
+
+@media (max-width: 1024px) {
+
+    
+    .banner {
+        padding-inline: 40px;
+    }
+
+    .header-half {
+        gap: 80px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .new-product {
+        margin-left: 40px;
+    }
+
+    .xx99 {
+        font-size: 48px;
+        line-height: 52px;
+        margin-left: 40px;
+    }
+
+    .text {
+        margin-left: 40px;
+    }
+
+    .see-product {
+        margin-left: 40px;
+    }
+
+    .categories {
+        padding: 0 40px;
+        gap: 20px;
+    }
+
+    .orange-container {
+        margin: 168px 40px 0;       
+    }
+
+    .orange-container span {
+        font-size: 48px;
+        line-height: 52px;
+        left: 550px;
+    }
+
+    .speaker-text {
+        margin-left: 460px;
+    }
+    .speaker-div{
+        width: 330px;
+        height: 410px;
+    }
+    .speaker-product {
+        margin-left: 460px;
+    }
+
+    .zx7-container {
+        margin: 40px 40px 0;
+    }
+
+    .earphone-section {
+        margin: 40px 40px 0;
+    }
+
+    
+    .about-gear {
+        width: calc(100% - 80px);
+        margin: 200px 40px 0;
+    }
+
+    .man-image {
+        width: 450px;
+        margin-left: 480px;
+        border-radius: 8px;
+    }
+
+    .footer {
+        padding: 75px 40px 48px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+
+    
+    .banner {
+        padding-inline: 24px;
+        height: auto;
+        padding-bottom: 80px;
+        text-align: center;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 24px;
+        padding-block: 24px;
+        border-bottom: 1px solid grey;
+    }
+
+    .header-half {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    .new-product {
+        margin-left: 0;
+        margin-top: 60px;
+        letter-spacing: 6px;
+    }
+
+    .xx99 {
+        font-size: 36px;
+        line-height: 40px;
+        margin-left: 0;
+        max-width: 100%;
+        margin-top: 16px;
+    }
+
+    .text {
+        margin-left: 0;
+        margin-top: 16px;
+        max-width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .see-product {
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 24px;
+    }
+
+    
+    .categories {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 24px;
+        margin-top: 150px;
+        gap: 180px;                 
+    }
+
+    .category-card {
+        width: 100%;
+        max-width: 400px;
+        padding-top: 80px;
+    }
+
+    .category-card > img {
+        width: 140px;
+        top: -120px;
+    }
+
+    
+    .orange-container {
+        height: auto;
+        min-height: 600px;
+        margin: 80px 24px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-end;
+        padding: 0 24px 60px;
+        text-align: center;
+    }
+
+    .speaker-div {
+        position: absolute;
+        width: 180px;
+        height: 240px;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 80px;
+        transition: all 0.3s ease-in-out;
+    }
+
+    
+    .speaker-div:hover {
+        transform: scale(1.05) translateX(-50%)translateY(-10px);
+    }
+
+    .orange-container span {
+        position: relative;        
+        left: auto;
+        top: auto;
+        font-size: 36px;
+        line-height: 40px;
+        text-align: center;
+        margin-bottom: 16px;
+        max-width: 100%;
+    }
+
+    .speaker-text {
+        margin-left: 0;
+        margin-top: 0;
+        text-align: center;
+        max-width: 250px;
+        margin-bottom: 24px;
+    }
+
+    .speaker-product {
+        margin-left: 0;
+        margin-bottom: -40px;
+       
+
+    }
+
+    .circle-line {
+        width: 300px;
+        height: 300px;
+        left: 50%;
+        top: 100px;
+        transform: translateX(-50%);
+    }
+    
+    .circle-line1 {
+        width: 350px;
+        height: 350px;
+        left: 50%;
+        top: 75px;
+        transform: translateX(-50%);
+    }
+    
+    .circle-line2 {
+        display: none;  
+    }
+
+    .zx7-container {
+        margin: 24px 24px 0;
+        height: 280px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .zx7-container span {
+        font-size: 22px;
+        left: 40px;
+        top: 80px;
+    }
+
+    .zx7-product {
+        left: 40px;
+        top: 148px;
+    }
+
+    
+    .earphone-section {
+        flex-direction: column;    
+        height: auto;
+        margin: 24px 24px 0;
+        gap: 24px;
+    }
+
+    .earphone-image {
+        width: 100%;
+        height: 280px;
+        background-size: cover;
+        background-position: center;
+        flex: none;
+    }
+
+    .yx1-earphones {
+        width: 100%;
+        height: 280px;
+        padding: 60px 40px;
+    }
+
+    .yx1-earphones span {
+        font-size: 24px;
+    }
+
+    .yx1-product {
+        margin-top: 32px;
+    }
+
+    
+    .about-gear {
+        width: calc(100% - 48px);
+        height: auto;
+        margin: 80px 24px 0;
+        display: flex;
+        flex-direction: column-reverse; 
+        position: relative;
+        
+    }
+
+    .man-image {
+        width: 100%;
+        height: 350px;
+        margin-left: 0;
+        border-radius: 8px;
+        margin-bottom: 40px;
+        position: relative;
+    }
+
+    .about-gear span {
+        position: relative;        
+        top: auto;
+        font-size: 28px;
+        line-height: 36px;
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 24px;
+    }
+
+    .gear-text {
+        position: relative;       
+        top: auto;
+        max-width: 100%;
+        text-align: center;
+        padding-bottom: 60px;
+    }
+
+    
+    .footer {
+        padding: 52px 24px 38px;
+        text-align: center;
+        margin-top: 80px;
+    }
+
+    .footer-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer img {
+        margin-bottom: 0;
+    }
+
+    .footer-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .footer-copyright {
+        margin-top: 0;            
+    }
+}
+
+
+
+@media (max-width: 480px) {
+
+    
+    .banner {
+        padding-inline: 20px;
+        padding-bottom: 60px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav span {
+        font-size: 10px;
+        padding: 15px 0 15px 0;
+    }
+
+    .new-product {
+        font-size: 12px;
+        letter-spacing: 4px;
+        margin-top: 40px;
+    }
+
+    .xx99 {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .text {
+        font-size: 14px;
+        line-height: 22px;
+        max-width: 100%;
+    }
+
+    .see-product {
+        width: 140px;
+        height: 44px;
+        font-size: 12px;
+        padding-top: 13px;
+    }
+
+    
+    .categories {
+        padding: 0 20px;
+        gap: 80px;
+        margin-top: 80px;
+    }
+
+    .category-card {
+        height: 180px;
+    }
+
+    .category-card > img {
+        width: 100px;
+        top: -70px;
+    }
+
+    .category-card span {
+        font-size: 15px;
+    }
+
+    
+    .orange-container {
+        margin: 60px 20px 0;
+        min-height: 500px;
+        padding: 0 20px 50px;
+    }
+
+    .speaker-div {
+        width: 180px;
+        height: 230px;
+        top: 30px;
+    }
+
+    .orange-container span {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    
+    .zx7-container {
+        margin: 20px 20px 0;
+        height: 250px;
+    }
+
+    .zx7-container span {
+        font-size: 20px;
+        left: 24px;
+        top: 70px;
+    }
+
+    .zx7-product {
+        left: 24px;
+        top: 130px;
+    }
+
+    
+    .earphone-section {
+        margin: 20px 20px 0;
+    }
+
+    .earphone-image {
+        height: 240px;
+    }
+
+    .yx1-earphones {
+        height: auto;
+        min-height: 240px;
+        padding: 40px 24px;
+    }
+
+    .yx1-earphones span {
+        font-size: 20px;
+    }
+
+    
+    .about-gear {
+        width: calc(100% - 40px);
+        margin: 60px 20px 0;
+    }
+
+    .man-image {
+        height: 280px;
+    }
+
+    .about-gear span {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .gear-text {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .footer {
+        padding: 52px 20px 38px;
+        margin-top: 60px;
+    }
+
+    .footer img {
+        width: 120px;
+        height: auto;
+    }
+
+    .footer-nav span {
+        font-size: 11px;
+        letter-spacing: 1px;
+        padding: 15px 0 15px 0;
+    }
+
+    .footer-description {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .footer-copyright {
+        font-size: 14px;
+    }
+
+    .social-icons img {
+        width: 20px;
+        height: 20px;
+    }
+}
